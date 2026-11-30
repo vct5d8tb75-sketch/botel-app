@@ -154,7 +154,7 @@ export default function HomePage() {
               </p>
             </div>
             <div className="cta-actions">
-              <Link className="button" href="/galerie/#paluba-klub">Prohlédnout palubu</Link>
+              <Link className="button" href="/paluby/">Prohlédnout palubu</Link>
             </div>
           </div>
         </div>

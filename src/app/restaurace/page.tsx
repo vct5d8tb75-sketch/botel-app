@@ -15,16 +15,22 @@ const riverPhotos = [
 
 const venues = [
   {
-    name: "Snídaňový salónek",
-    href: "/galerie/#snidanovy-salonek",
-    link: "Galerie SNÍDAŇOVÉHO SALÓNKU",
-    text: "Prostor pro snídaně hostů s výhledem na vodu.",
-  },
-  {
     name: "Paluba KLUB",
     href: "/galerie/#paluba-klub",
     link: "Galerie PALUBY KLUB",
     text: "Hlavni bar The Botel pro vecerni provoz, drinky a setkani.",
+  },
+  {
+    name: "SUNDECK",
+    href: "/galerie/#sundeck",
+    link: "Galerie SUNDECK",
+    text: "Otevřené posezení na horní palubě s výhledem na řeku a společným barem.",
+  },
+  {
+    name: "HORIZON",
+    href: "/galerie/#horizon",
+    link: "Galerie HORIZON",
+    text: "Posezení ve stínu dvou stanových plachet se společným barem horní paluby.",
   },
   {
     name: "The AFT (připravujeme)",
@@ -38,20 +44,9 @@ export default function RestaurantPage() {
   return (
     <PublicPage
       eyebrow="Restaurace a bar"
-      title="Snídaňový salónek, Paluba KLUB a The AFT"
-      description="Snídaně ve Snídaňovém salónku, hlavní bar Paluba KLUB a zadní paluba The AFT."
+      title="Snídaňový salónek"
+      description="Snídaně na vodě s výhledem na Vltavu. Objevte také bary a společenské paluby The Botel."
     >
-      <section className="page-section">
-        <div className="card-grid">
-          {venues.map((venue) => (
-            <article className="feature-card" key={venue.name}>
-              <h3>{venue.name}</h3>
-              <p className="muted">{venue.text}</p>
-              <a className="button secondary" href={venue.href}>{venue.link}</a>
-            </article>
-          ))}
-        </div>
-      </section>
       <section id="the-river" className="page-section" aria-label="Fotogalerie Snídaňový salónek">
         <div className="section-head">
           <div>
@@ -61,6 +56,18 @@ export default function RestaurantPage() {
           <p>Prohlédněte si restauraci a snídaňový bufet. Kliknutím fotografii zvětšíte.</p>
         </div>
         <EconomyGallery photos={riverPhotos} category="Snídaňový salónek" assetDirectory="/restaurants/the-river" thumbnails={false} />
+      </section>
+      <section className="page-section">
+        <div className="section-head"><div><span className="eyebrow">Objevte další paluby</span><h2>PALUBY A BARY THE BOTEL</h2></div></div>
+        <div className="card-grid">
+          {venues.map((venue) => (
+            <article className="feature-card" key={venue.name}>
+              <h3>{venue.name}</h3>
+              <p className="muted">{venue.text}</p>
+              <a className="button secondary" href={venue.href}>{venue.link}</a>
+            </article>
+          ))}
+        </div>
       </section>
     </PublicPage>
   );
