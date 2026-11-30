@@ -67,9 +67,9 @@ export default function HomePage() {
           <div className="section-head intro-heading">
             <span className="eyebrow">The Botel · Praha</span>
             <div className="intro-lead">
-              <h2>Hotel, který stojí za to zažít –</h2>{" "}
+              <h2>Hotel, který stojí za to zažít – nejenom přespat.</h2>{" "}
               <p>
-                nejenom přespat. Ráno se probudit nad řekou, dát si snídani na palubě a večer sledovat,
+                Ráno se probudit nad řekou, dát si snídani na palubě a večer sledovat,
                 jak se Praha odráží ve Vltavě.
               </p>
             </div>
