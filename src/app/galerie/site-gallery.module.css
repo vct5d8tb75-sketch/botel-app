@@ -8,3 +8,6 @@
 
 .category { scroll-margin-top: 100px; }
 .preparing { font-family: var(--font-sans), sans-serif; font-size: 16px; font-weight: 500; }
+
+.category h2 { text-transform: uppercase; }
+.preparing { text-transform: none; }

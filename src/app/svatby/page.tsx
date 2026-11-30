@@ -23,12 +23,11 @@ const weddingHighlights = [
 ];
 
 const capacities = [
-  { label: "The Sun Deck", value: "az 250", note: "hostu pro obrad a palubni program" },
-  { label: "Hostina", value: "az 140", note: "hostu podle zvoleneho usporadani" },
-  { label: "Ubytovani", value: "az 68", note: "hostu primo na lodi" },
-  { label: "Luzka", value: "62", note: "v pokojich a kajutach The Botel" },
-  { label: "Pokoje", value: "40", note: "vcetne zazemi pro novomanzele" },
-  { label: "Parkovani", value: "az 50", note: "mist podle aktualni dohody" },
+  { label: "SUNDECK", value: "140", note: "hostů pro obřad a palubní program" },
+  { label: "Hostina", value: "až 80", note: "hostů podle zvoleného uspořádání" },
+  { label: "Ubytování", value: "až 64", note: "hostů přímo na lodi" },
+  { label: "Pokoje", value: "38", note: "včetně zázemí pro novomanžele" },
+  { label: "Parkování", value: "30", note: "parkovacích míst" },
 ];
 
 const weddingFlow = [

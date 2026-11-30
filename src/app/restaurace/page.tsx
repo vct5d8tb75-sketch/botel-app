@@ -32,7 +32,7 @@ export default function RestaurantPage() {
   return (
     <PublicPage
       eyebrow="Restaurace a bar"
-      title="Snídaňový salónek, Paluba KLUB a The AFT (připravujeme)"
+      title="Snídaňový salónek, Paluba KLUB a The AFT"
       description="Snídaně ve Snídaňovém salónku, hlavní bar Paluba KLUB a zadní paluba The AFT."
     >
       <section className="page-section">
@@ -50,7 +50,7 @@ export default function RestaurantPage() {
         <div className="section-head">
           <div>
             <span className="eyebrow">Snídaně na vodě</span>
-            <h2>Snídaňový salónek</h2>
+            <h2>SNÍDAŇOVÝ SALÓNEK</h2>
           </div>
           <p>Prohlédněte si restauraci a snídaňový bufet. Kliknutím fotografii zvětšíte.</p>
         </div>
