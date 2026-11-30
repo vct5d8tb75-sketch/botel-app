@@ -13,12 +13,11 @@ const highlights = [
 ];
 
 const departmentLogos = [
-  { name: "Snídaňový salónek", label: "Snídaně pro hosty", href: "/restaurace", hasWaves: true },
-  { name: "AFT", label: "Bar na zadní palubě", href: "/restaurace", hasWaves: true },
-  { name: "Salon", label: "Hlavní společenská místnost", href: "/eventy" },
-  { name: "Sun Deck", label: "Sluneční terasa", href: "/terasa" },
-  { name: "Horizon", label: "Up deck bar", href: "/terasa" },
-  { name: "Deck", label: "Hlavní bar", href: "/restaurace" },
+  { name: "Snídaňový salónek", label: "Snídaně pro hosty", href: "/galerie/#snidanovy-salonek", hasWaves: true, prefix: false, preparing: false },
+  { name: "AFT", label: "Bar na zadní palubě", href: "/galerie/#the-aft", hasWaves: true, prefix: true, preparing: true },
+  { name: "Paluba KLUB", label: "Hlavní společenská paluba", href: "/galerie/#paluba-klub", hasWaves: false, prefix: false, preparing: false },
+  { name: "SUNDECK", label: "Otevřené posezení na horní palubě", href: "/galerie/#sundeck", hasWaves: false, prefix: false, preparing: false },
+  { name: "Horizon", label: "Posezení pod stanovými plachtami", href: "/galerie/#horizon", hasWaves: false, prefix: true, preparing: false },
 ];
 
 export default function HomePage() {
@@ -155,7 +154,7 @@ export default function HomePage() {
               </p>
             </div>
             <div className="cta-actions">
-              <Link className="button" href="/eventy">Prohlédnout eventy <ArrowRight size={17} aria-hidden="true" /></Link>
+              <Link className="button" href="/galerie/#paluba-klub">Prohlédnout palubu</Link>
             </div>
           </div>
         </div>
@@ -173,10 +172,11 @@ export default function HomePage() {
           <div className="department-logo-grid">
             {departmentLogos.map((item) => (
               <Link className="department-logo-card" href={item.href} key={item.name}>
-                <span className="department-logo" aria-label={`${item.name === "Snídaňový salónek" ? "" : "The "}${item.name} ${item.label}`}>
-                  {item.name !== "Snídaňový salónek" && <span className="the">The</span>}
+                <span className="department-logo" aria-label={`${item.prefix ? "The " : ""}${item.name} ${item.label}${item.preparing ? " (připravujeme)" : ""}`}>
+                  {item.prefix && <span className="the">The</span>}
                   <span className="name">{item.name}</span>
                   <span className="sub">{item.label}</span>
+                  {item.preparing && <small className="department-preparing">(připravujeme)</small>}
                   {item.hasWaves ? <span className="wave-mark" aria-hidden="true" /> : null}
                 </span>
               </Link>

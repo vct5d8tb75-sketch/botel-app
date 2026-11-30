@@ -2,7 +2,7 @@ import { PublicPage } from "@/components/public-page";
 
 const eventSpaces = [
   {
-    name: "The Salon",
+    name: "Paluba KLUB",
     text: "Hlavni spolecenska mistnost v prvnim patre pro konference, oslavy, prezentace a vecerni program.",
   },
   {
@@ -10,7 +10,7 @@ const eventSpaces = [
     text: "Slunecni paluba pro welcome drink, obrad, networking nebo vecerni posezeni nad rekou.",
   },
   {
-    name: "Snídaňový salónek a The Deck",
+    name: "Snídaňový salónek a Paluba KLUB",
     text: "Restaurace, hlavni bar a palubni servis pro hostiny, firemni catering a privatni bar.",
   },
 ];

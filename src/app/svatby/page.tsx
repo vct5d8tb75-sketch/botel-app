@@ -34,8 +34,8 @@ const capacities = [
 const weddingFlow = [
   "Priprava, dekorace a koordinace hostu eventovym tymem",
   "Obrad na slunecni palube The Sun Deck s vyhledem na reku",
-  "Hostina ve Snídaňovém salónku, The Salon nebo ve vnitrnich prostorach pri spatnem pocasi",
-  "Vecerni bar v The Deck, The Horizon nebo The AFT",
+  "Hostina ve Snídaňovém salónku, Paluba KLUB nebo ve vnitrnich prostorach pri spatnem pocasi",
+  "Vecerni bar v Paluba KLUB, The Horizon nebo The AFT",
   "Ubytovani hostu primo v pokojich a kajutach The Botel",
 ];
 

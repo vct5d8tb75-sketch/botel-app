@@ -328,7 +328,8 @@ select {
 }
 
 .intro-lead p {
-  display: inline;
+  display: block;
+  margin-top: 18px;
   max-width: none;
   color: var(--heading-gold);
   font-family: var(--font-serif), Georgia, serif;
@@ -1385,3 +1386,5 @@ select {
   position: relative;
   display: block;
 }
+
+.department-preparing { font-size: 14px; font-weight: 500; text-transform: none; }

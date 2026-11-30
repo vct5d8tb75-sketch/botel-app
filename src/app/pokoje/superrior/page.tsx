@@ -22,13 +22,13 @@ const photos = [
   [17, "Dvoulůžko s modrou skříní a pracovním stolem"],
 ] as const;
 
-export default function SuperriorPage() {
+export default function SuperiorPage() {
   return (
-    <PublicPage eyebrow="Pokoje · SUPERRIOR" title="SUPERRIOR" description="Prohlédněte si fotografie pokojů, interiérů a koupelen této kategorie.">
+    <PublicPage eyebrow="Pokoje · SUPERIOR" title="SUPERIOR" description="Prohlédněte si fotografie pokojů, interiérů a koupelen této kategorie.">
       <section className="page-section">
         <Link className="button" href="/pokoje/">← Všechny kategorie pokojů</Link>
         <p style={{ margin: "24px 0" }}>17 fotografií · Kliknutím fotografii zvětšíte. Podrobnosti o ubytování brzy doplníme.</p>
-        <EconomyGallery photos={photos} category="SUPERRIOR" directory="superrior" thumbnails={false} />
+        <EconomyGallery photos={photos} category="SUPERIOR" directory="superrior" thumbnails={false} />
       </section>
     </PublicPage>
   );

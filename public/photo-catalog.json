@@ -647,6 +647,69 @@
       "original": "IMG_0575.JPG",
       "description": "Detail sladkého pečiva a svíčky",
       "source_sha256": "7f84a59b9d27d69780ff8a97a9006118abf158c6f69f76b1961d9cf2713205f5"
+    },
+    {
+      "asset": "/decks/klub/img_0744.webp",
+      "number": 89,
+      "original": "IMG_0744.JPG",
+      "description": "Paluba KLUB s posezením u oken",
+      "source_sha256": "ab3f8e288f166c3730d258c1a6af234e30937a0733c3f4493fbc23666e2a2d61"
+    },
+    {
+      "asset": "/decks/klub/img_0941.webp",
+      "number": 90,
+      "original": "IMG_0941.JPG",
+      "description": "Celkový pohled na Palubu KLUB",
+      "source_sha256": "f1c497aa4a09cab37f8128dccf29ea2c5535fe5abc4485d1e2d02ab5ccf31349"
+    },
+    {
+      "asset": "/decks/klub/img_0942.webp",
+      "number": 91,
+      "original": "IMG_0942.JPG",
+      "description": "Stoly a posezení na Palubě KLUB",
+      "source_sha256": "221f9ff9b1d9c58a012caa5b6b54ab36c207095c1d8c5754c32d18ec762de727"
+    },
+    {
+      "asset": "/decks/klub/img_0944.webp",
+      "number": 92,
+      "original": "IMG_0944.JPG",
+      "description": "Posezení u oken na Palubě KLUB",
+      "source_sha256": "620314b64b8bec4cd28fc40c8431a62e61e5c6fcd3d9c3eaa62b523308704053"
+    },
+    {
+      "asset": "/decks/klub/img_0945.webp",
+      "number": 93,
+      "original": "IMG_0945.JPG",
+      "description": "Detail stolu na Palubě KLUB",
+      "source_sha256": "8be751e46d2260e13c0181c05844e6453c1111c1ed380fb2321ea44af8a85e8e"
+    },
+    {
+      "asset": "/decks/horizon/img_0605.webp",
+      "number": 94,
+      "original": "IMG_0605.JPG",
+      "description": "Horizon: posezení pod stanovými plachtami",
+      "source_sha256": "bbd7d2bcc1672d18c12b211697654e2bb4f2e5650f720ebcc521efd2616a1644"
+    },
+    {
+      "asset": "/decks/horizon/img_0606.webp",
+      "number": 95,
+      "original": "IMG_0606.JPG",
+      "description": "Horizon: zastíněná horní paluba a společný bar",
+      "source_sha256": "40b02e730c29d2b251f628cbb9ec6403c372210fc53f0ca94866f23f97718c48"
+    },
+    {
+      "asset": "/decks/horizon/img_0607.webp",
+      "number": 96,
+      "original": "IMG_0607.JPG",
+      "description": "Horizon: křesla a stolky pod zastíněním",
+      "source_sha256": "7f5cb1b4e0f1c25998d070ddf3584e0286a59974a8f6ef52221a2d0d21ce5859"
+    },
+    {
+      "asset": "/decks/horizon/img_0954.webp",
+      "number": 97,
+      "original": "IMG_0954.JPG",
+      "description": "Horizon: dvě stanové plachty na horní palubě",
+      "source_sha256": "4a354197285f0192c3d2efbd6bdbfca1d39d4632844913d878352b01a179d1ec"
     }
   ]
 }

@@ -19,12 +19,12 @@ const venues = [
     text: "Prostor pro snídaně hostů s výhledem na vodu.",
   },
   {
-    name: "The Deck",
+    name: "Paluba KLUB",
     text: "Hlavni bar The Botel pro vecerni provoz, drinky a setkani.",
   },
   {
-    name: "The AFT",
-    text: "Bar na zadni palube pro klidne posezeni, eventy a privatni servis.",
+    name: "The AFT (připravujeme)",
+    text: "Bar na zadní palubě připravujeme. Vizualizaci brzy doplníme.",
   },
 ];
 
@@ -32,8 +32,8 @@ export default function RestaurantPage() {
   return (
     <PublicPage
       eyebrow="Restaurace a bar"
-      title="Snídaňový salónek, The Deck a The AFT"
-      description="Snídaně ve Snídaňovém salónku, hlavní bar The Deck a zadní paluba The AFT."
+      title="Snídaňový salónek, Paluba KLUB a The AFT (připravujeme)"
+      description="Snídaně ve Snídaňovém salónku, hlavní bar Paluba KLUB a zadní paluba The AFT."
     >
       <section className="page-section">
         <div className="card-grid">

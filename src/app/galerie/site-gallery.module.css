@@ -5,3 +5,6 @@
 .count { margin: 0 0 32px; color: var(--text-muted); }
 .category { margin-bottom: 56px; }
 .category:last-of-type { margin-bottom: 0; }
+
+.category { scroll-margin-top: 100px; }
+.preparing { font-family: var(--font-sans), sans-serif; font-size: 16px; font-weight: 500; }
