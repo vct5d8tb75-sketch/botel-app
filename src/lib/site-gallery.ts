@@ -6,7 +6,7 @@ const categories = [
   ["ekonomy", "Ekonomy"], ["superior", "SUPERIOR"], ["deluxe", "Deluxe"], ["dalsi-pokoje", "Další pokoje"],
   ["snidanovy-salonek", "Snídaňový salónek"], ["paluba-klub", "Paluba KLUB"], ["sundeck", "SUNDECK"],
   ["horizon", "Horizon"], ["the-aft", "The AFT"], ["bary-interiery", "Bary a interiéry"],
-  ["svatby", "Svatby"], ["eventy", "Eventy"], ["botel-praha", "Botel a Praha"], ["posadka", "Posádka"],
+  ["svatby", "Svatby"], ["eventy", "Eventy"], ["botel-praha", "Botel a Praha"],
 ];
 
 function categoryFor(src: string) {
@@ -19,7 +19,6 @@ function categoryFor(src: string) {
   if (src === "/marina-gallery/interior/interior-06.jpg") return "Paluba KLUB";
   if (src.startsWith("/restaurants/")) return "Snídaňový salónek";
   if (src.startsWith("/weddings/")) return "Svatby";
-  if (src.startsWith("/crew/")) return "Posádka";
   if (src.startsWith("/terrace-") || src === "/homepage-vltava-perspective.webp") return "SUNDECK";
   const legacy = legacyPhotos.find((photo) => photo.src === src);
   if (legacy?.category === "Pokoje") return "Další pokoje";
@@ -36,6 +35,6 @@ export const siteGallery = categories.map(([id, category]) => ({
   photos: catalog.photos.filter((photo) => categoryFor(photo.asset) === category || (id === "horizon" && photo.asset === "/terrace-sun-deck-bar.jpg")).map((photo) => ({
     src: photo.asset as `/${string}`,
     number: photo.number,
-    alt: "description" in photo ? String(photo.description) : legacyPhotos.find((item) => item.src === photo.asset)?.title ?? (category === "Posádka" ? "Kapitán The Botel" : category === "SUNDECK" || category === "Horizon" ? "Horní paluba The Botel" : "The Botel na Vltavě v Praze"),
+    alt: "description" in photo ? String(photo.description) : legacyPhotos.find((item) => item.src === photo.asset)?.title ?? (category === "SUNDECK" || category === "Horizon" ? "Horní paluba The Botel" : "The Botel na Vltavě v Praze"),
   })),
 })).filter((group) => group.photos.length > 0 || group.notice);
