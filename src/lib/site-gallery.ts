@@ -13,6 +13,7 @@ function categoryFor(src: string) {
   if (src.startsWith("/rooms/ekonomy/")) return "Ekonomy";
   if (src.startsWith("/rooms/superrior/")) return "SUPERIOR";
   if (src.startsWith("/rooms/deluxe/")) return "Deluxe";
+  if (src.startsWith("/decks/aft/")) return "The AFT";
   if (src.startsWith("/decks/klub/")) return "Paluba KLUB";
   if (src.startsWith("/decks/horizon/")) return "Horizon";
   if (src === "/marina-gallery/interior/interior-06.jpg") return "Paluba KLUB";
@@ -31,7 +32,7 @@ function categoryFor(src: string) {
 
 export const siteGallery = categories.map(([id, category]) => ({
   id, category,
-  notice: id === "the-aft" ? "Připravujeme pro vás bar na zadní palubě. Vizualizaci brzy doplníme." : undefined,
+  notice: id === "the-aft" ? "Připravujeme pro vás letní bar na zadní palubě THE AFT. Prohlédněte si vizualizace budoucí podoby baru a terasy. Součástí plánované úpravy je také stání pro lodě u letního baru." : undefined,
   photos: catalog.photos.filter((photo) => categoryFor(photo.asset) === category || (id === "horizon" && photo.asset === "/terrace-sun-deck-bar.jpg")).map((photo) => ({
     src: photo.asset as `/${string}`,
     number: photo.number,

@@ -24,7 +24,7 @@ const venues = [
   },
   {
     name: "The AFT (připravujeme)",
-    text: "Bar na zadní palubě připravujeme. Vizualizaci brzy doplníme.",
+    text: "Letní bar na zadní palubě připravujeme. Součástí plánu je také stání pro lodě u baru.",
   },
 ];
 
@@ -40,6 +40,7 @@ export default function RestaurantPage() {
           {venues.map((venue) => (
             <article className="feature-card" key={venue.name}>
               <h3>{venue.name}</h3>
+              {venue.name.startsWith("The AFT") && <a className="text-link" href="/galerie/#the-aft">Prohlédnout vizualizace THE AFT</a>}
               <p className="muted">{venue.text}</p>
             </article>
           ))}

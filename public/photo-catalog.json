@@ -710,6 +710,20 @@
       "original": "IMG_0954.JPG",
       "description": "Horizon: dvě stanové plachty na horní palubě",
       "source_sha256": "4a354197285f0192c3d2efbd6bdbfca1d39d4632844913d878352b01a179d1ec"
+    },
+    {
+      "asset": "/decks/aft/aft-terrace.webp",
+      "number": 98,
+      "original": "Modern riverside terrace by the marina.png",
+      "description": "Vizualizace THE AFT: letní terasa, bar a stání pro lodě",
+      "source_sha256": "c8fa84591e04de0aac66d5a45750af2663aafbc017bf492dc0495f0387edf409"
+    },
+    {
+      "asset": "/decks/aft/aft-bar.webp",
+      "number": 99,
+      "original": "Moderní říční bar při západu slunce.png",
+      "description": "Vizualizace THE AFT: bar s výhledem na řeku",
+      "source_sha256": "ca9f07075a23c9b9f038d466501705ca795d12b10b8807d3e843fc134c99fbfc"
     }
   ]
 }

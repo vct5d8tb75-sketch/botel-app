@@ -97,6 +97,8 @@ const photoIndex = new Map<string, number>([
   ["/decks/horizon/img_0606.webp", 95],
   ["/decks/horizon/img_0607.webp", 96],
   ["/decks/horizon/img_0954.webp", 97],
+  ["/decks/aft/aft-terrace.webp", 98],
+  ["/decks/aft/aft-bar.webp", 99],
 ]);
 
 const canonicalPhoto = (src: string) => src.split("?")[0].replace("/thumbs/", "/");
