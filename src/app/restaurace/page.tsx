@@ -16,14 +16,20 @@ const riverPhotos = [
 const venues = [
   {
     name: "Snídaňový salónek",
+    href: "/galerie/#snidanovy-salonek",
+    link: "Galerie SNÍDAŇOVÉHO SALÓNKU",
     text: "Prostor pro snídaně hostů s výhledem na vodu.",
   },
   {
     name: "Paluba KLUB",
+    href: "/galerie/#paluba-klub",
+    link: "Galerie PALUBY KLUB",
     text: "Hlavni bar The Botel pro vecerni provoz, drinky a setkani.",
   },
   {
     name: "The AFT (připravujeme)",
+    href: "/galerie/#the-aft",
+    link: "Galerie THE AFT",
     text: "Letní bar na zadní palubě připravujeme. Součástí plánu je také stání pro lodě u baru.",
   },
 ];
@@ -40,8 +46,8 @@ export default function RestaurantPage() {
           {venues.map((venue) => (
             <article className="feature-card" key={venue.name}>
               <h3>{venue.name}</h3>
-              {venue.name.startsWith("The AFT") && <a className="text-link" href="/galerie/#the-aft">Prohlédnout vizualizace THE AFT</a>}
               <p className="muted">{venue.text}</p>
+              <a className="button secondary" href={venue.href}>{venue.link}</a>
             </article>
           ))}
         </div>
